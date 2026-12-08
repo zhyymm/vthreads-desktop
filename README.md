@@ -30,6 +30,20 @@ Unlike browser sniffers that require manual episode-by-episode playback, VThread
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="./assets/main-ui.png" alt="VThreads Pro Main Interface" width="820" />
+</p>
+<p align="center"><em>Clean Windows 11 native interface with smart link parser &amp; local multi-threaded download queue</em></p>
+
+<p align="center">
+  <img src="./assets/batch-episodes.png" alt="VThreads Pro Full-Series Batch Download" width="820" />
+</p>
+<p align="center"><em>One-click full-series episode parsing (e.g. 92 episodes listed at once with quality &amp; range selection)</em></p>
+
+---
+
 ## Key Features
 
 - **30+ Platforms Supported**: Extracts watermark-free video/audio streams from major global and Chinese platforms.

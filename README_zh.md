@@ -30,6 +30,20 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="./assets/main-ui.png" alt="VThreads Pro 主界面" width="820" />
+</p>
+<p align="center"><em>极简 Windows 11 原生风格主界面：一键粘贴链接智能解析，支持多任务并发与本地队列管理</em></p>
+
+<p align="center">
+  <img src="./assets/batch-episodes.png" alt="VThreads Pro 短剧全集批量下载" width="820" />
+</p>
+<p align="center"><em>短剧全集一键批量解析：单条分享链接即可列出全剧集数（如 92 集），支持清晰度与选集范围批量下载</em></p>
+
+---
+
 ## 核心功能亮点
 
 - **全网 30+ 平台一站式解析**：覆盖国内外主流短视频、社交平台与长视频站点，自动提取无水印直链。
