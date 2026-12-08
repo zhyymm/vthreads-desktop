@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://vthreads.top"><strong>官方网站</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="https://dl.vthreads.top/VThreads-Pro-Portable-1.2.2.exe"><strong>高速直链下载 (v1.2.2)</strong></a>
+  <a href="https://dl.vthreads.top/VThreads-Pro-Portable-1.2.3.exe"><strong>高速直链下载 (v1.2.3)</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/zhyymm/vthreads-desktop/releases"><strong>GitHub Releases</strong></a>
   &nbsp;&bull;&nbsp;
@@ -24,7 +24,7 @@
 
 ## 软件简介
 
-**VThreads Pro**（当前最新版本 `v1.2.2`）是一款专为创作者、剪辑师与视频收藏爱好者打造的 Windows 桌面下载客户端，支持粘贴链接直接提取无水印高清视频、音频与短剧剧集，方便个人离线保存与素材整理。
+**VThreads Pro**（当前最新版本 `v1.2.3`）是一款专为创作者、剪辑师与视频收藏爱好者打造的 Windows 桌面下载客户端，支持粘贴链接直接提取无水印高清视频、音频与短剧剧集，方便个人离线保存与素材整理。
 
 无需配置系统代理与根证书、无需“边播边抓包”，粘贴分享链接即可自动识别分集与多清晰度，并支持多任务并发高速下载。
 
@@ -67,11 +67,11 @@
 
 ## 快速开始
 
-1. **下载客户端（`v1.2.2`）**：
-   - **国内高速直链**：[VThreads-Pro-Portable-1.2.2.exe](https://dl.vthreads.top/VThreads-Pro-Portable-1.2.2.exe)
+1. **下载客户端（`v1.2.3`）**：
+   - **国内高速直链**：[VThreads-Pro-Portable-1.2.3.exe](https://dl.vthreads.top/VThreads-Pro-Portable-1.2.3.exe)
    - **官方网站**：[https://vthreads.top](https://vthreads.top)
    - **GitHub 备用下载**：[Releases 页面](https://github.com/zhyymm/vthreads-desktop/releases)
-2. 双击运行 `VThreads-Pro-Portable-1.2.2.exe`（支持 Windows 10 / 11 64 位）。
+2. 双击运行 `VThreads-Pro-Portable-1.2.3.exe`（支持 Windows 10 / 11 64 位）。
 3. 在「解析」页面粘贴任意视频或短剧分享链接，选择清晰度或剧集后点击下载即可。
 
 ---

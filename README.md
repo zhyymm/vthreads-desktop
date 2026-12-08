@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://vthreads.top"><strong>Official Website</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="https://dl.vthreads.top/VThreads-Pro-Portable-1.2.2.exe"><strong>Direct Download (v1.2.2)</strong></a>
+  <a href="https://dl.vthreads.top/VThreads-Pro-Portable-1.2.3.exe"><strong>Direct Download (v1.2.3)</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/zhyymm/vthreads-desktop/releases"><strong>GitHub Releases</strong></a>
   &nbsp;&bull;&nbsp;
@@ -24,7 +24,7 @@
 
 ## Overview
 
-**VThreads Pro** (`v1.2.2`) is a lightweight Windows desktop application built for creators, editors, and collectors to parse media links and save videos, audio tracks, and multi-episode short drama playlists for personal offline viewing and reference.
+**VThreads Pro** (`v1.2.3`) is a lightweight Windows desktop application built for creators, editors, and collectors to parse media links and save videos, audio tracks, and multi-episode short drama playlists for personal offline viewing and reference.
 
 Unlike browser sniffers that require manual episode-by-episode playback, VThreads Pro parses share links directly—supporting **one-click full-series episode listing and batch concurrent downloads** for supported short-drama platforms.
 
@@ -68,11 +68,11 @@ Unlike browser sniffers that require manual episode-by-episode playback, VThread
 
 ## Download & Quick Start
 
-1. **Download VThreads Pro (`v1.2.2`)**:
-   - **High-Speed Direct Link**: [VThreads-Pro-Portable-1.2.2.exe](https://dl.vthreads.top/VThreads-Pro-Portable-1.2.2.exe)
+1. **Download VThreads Pro (`v1.2.3`)**:
+   - **High-Speed Direct Link**: [VThreads-Pro-Portable-1.2.3.exe](https://dl.vthreads.top/VThreads-Pro-Portable-1.2.3.exe)
    - **Official Website**: [https://vthreads.top](https://vthreads.top)
    - **GitHub Releases**: [Releases Page](https://github.com/zhyymm/vthreads-desktop/releases)
-2. Launch `VThreads-Pro-Portable-1.2.2.exe` (Windows 10 / 11 64-bit).
+2. Launch `VThreads-Pro-Portable-1.2.3.exe` (Windows 10 / 11 64-bit).
 3. Paste any supported video or short-drama share link into the **Parser** tab, select the desired quality or episodes, and click **Download**.
 
 ---
